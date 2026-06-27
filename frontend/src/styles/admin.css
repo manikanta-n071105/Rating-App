@@ -1,0 +1,152 @@
+/* ===== Page Base ===== */
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fb, #e9ecf3);
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* ===== Grid ===== */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ===== Card ===== */
+.team-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Card Content ===== */
+.team-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.team-members {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 6px 0 12px;
+}
+
+/* ===== Status ===== */
+.status {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.status span {
+  font-weight: 600;
+}
+
+.visible-yes {
+  color: #16a34a;
+}
+
+.visible-no {
+  color: #dc2626;
+}
+
+.rating-open {
+  color: #2563eb;
+}
+
+.rating-stopped {
+  color: #dc2626;
+}
+
+/* ===== Rating ===== */
+.avg-rating {
+  margin: 10px 0;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ===== Buttons ===== */
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-show {
+  background: #2563eb;
+  color: white;
+}
+
+.btn-hide {
+  background: #6b7280;
+  color: white;
+}
+
+.btn-stop {
+  background: #dc2626;
+  color: white;
+}
+
+/* ===== Loading Skeleton ===== */
+.skeleton {
+  height: 180px;
+  background: linear-gradient(
+    90deg,
+    #e5e7eb 25%,
+    #f3f4f6 37%,
+    #e5e7eb 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 16px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* ===== Mobile Optimization ===== */
+@media (max-width: 480px) {
+  .admin-title {
+    font-size: 22px;
+  }
+
+  .team-card {
+    padding: 15px;
+  }
+}

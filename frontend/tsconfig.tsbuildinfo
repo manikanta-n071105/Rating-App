@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/protectedroute.tsx","./src/pages/admindashboard.tsx","./src/pages/history.tsx","./src/pages/login.tsx","./src/pages/register.tsx","./src/pages/vote.tsx","./src/services/api.js","./src/utils/auth.js"],"version":"5.9.3"}

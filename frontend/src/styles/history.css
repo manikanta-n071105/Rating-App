@@ -1,0 +1,103 @@
+/* ===== Page Base ===== */
+.history-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fb, #eef2ff);
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.history-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #1f2937;
+}
+
+/* ===== History List ===== */
+.history-list {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ===== Card ===== */
+.history-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.history-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Text ===== */
+.team-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  flex: 1;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rating-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2563eb;
+  min-width: 60px;
+  text-align: right;
+}
+
+/* ===== Empty State ===== */
+.empty-history {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 50px;
+}
+
+/* ===== Loading Skeleton ===== */
+.skeleton {
+  height: 70px;
+  background: linear-gradient(
+    90deg,
+    #e5e7eb 25%,
+    #f3f4f6 37%,
+    #e5e7eb 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+  border-radius: 14px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+/* ===== Mobile Optimization ===== */
+@media (max-width: 480px) {
+  .history-title {
+    font-size: 22px;
+  }
+
+  .history-card {
+    padding: 14px;
+  }
+}
